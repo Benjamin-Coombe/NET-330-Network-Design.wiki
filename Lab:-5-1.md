@@ -1,12 +1,6 @@
-#### Assigning IP helper addresses
-Enter the `CLI` for a MLS
-In `(config)` mode type `interface vlan {VLAN-ID}`
-Then type `ip helper-address {IPaddr-DHCP-Server}`
-Type `exit`
-Repeat steps 2 to 4 for the rest of the VLANs
+#### Issues
 
-#### DNS Setup
-Click `Services` Tab
-Select `DNS`
-`Name` is the DNS record you want to set.
-Then set the DNS type, for our case, type A is what we used
+I forgot to give all VLANs the IP helper address causing issues when trying to assign DHCP. Make sure to do that
+
+I found the Lab instructions to be very confusing and difficult to follow to the point of I don't know if I set up my network infrastructure correctly.
+
