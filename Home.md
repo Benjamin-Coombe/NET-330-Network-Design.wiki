@@ -6,9 +6,9 @@
 
 [[ Lab: 5-1]]
 
-[[ Week 5]]
+[[ Lab: NAT-1]]
 
-[[ Week 6]]
+[[ Lab: NAT-2]]
 
 [[ Week 7]]
 
