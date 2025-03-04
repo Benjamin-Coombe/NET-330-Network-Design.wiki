@@ -8,7 +8,7 @@
 
 [[ Lab: NAT-1]]
 
-[[ Lab: NAT-2]]
+[[ Lab: PAT-2]]
 
 [[ Week 7]]
 
