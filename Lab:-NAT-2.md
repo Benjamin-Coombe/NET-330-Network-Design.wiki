@@ -1,2 +1,1 @@
-ip nat inside
-ip nat outside
+a
